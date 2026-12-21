@@ -1,7 +1,7 @@
 services:
   db:
     container_name: revu-postgres
-    image: postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    image: postgres:16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-revu}
@@ -66,7 +66,7 @@ services:
 
   backup:
     container_name: revu-backup
-    image: node:26-bookworm-slim@sha256:0042e17d232a87a2cd485be1da7900fca4d10a4ad11b29e9285da1d2e54798c9
+    image: node:26-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214
     restart: unless-stopped
     working_dir: /opt/revu
     entrypoint:
